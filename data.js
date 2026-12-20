@@ -639,14 +639,16 @@ const FILMS_MEDUSA  = [
     },
 
     {
-    c:  'M0028',
+    c:  'M0028<br><span style="font-weight:300;letter-spacing:0.1em;opacity:0.6;">(First release)</span><br>Unknown<br><span style="font-weight:300;letter-spacing:0.1em;opacity:0.6;">(Re-release)</span>',
     t:  'Tornado Strike Force',
-    y:  'Possibly 1984',
-    d:  'Antonio Margheriti',
+    ot: 'Tornado',
+    y:  'Possibly 1984 <span style="font-weight:300;letter-spacing:0.1em;opacity:0.6;">(VHS)</span><br>1987 <span style="font-weight:300;letter-spacing:0.1em;opacity:0.6;">(VHS re-release)</span>',
+    d:  'Antonio Margheriti<br>(Credited as Anthony M. Dawson)',
     co: 'Italy',
     g:  'Action / Drama',
     f:  'VHS',
     s:  'During the Vietnam war, an army sergeant rebels against his tyrant commanding officer, whilst they are cut off by the enemy in the jungle.',
+    n:  "Produced in 1983.<br>The 1987 re-release has identical cover art, featuring the director's son Eduardo Margheriti manning the M60 machine gun. The label on the tape is glossy, while the original label was paper.",
     },
 
     {
