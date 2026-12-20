@@ -3123,7 +3123,7 @@ const FILMS_PEGASUS = [
     c:  'P0001/2',
     t:  'Captain Yankee and the Jungle Raiders',
     y:  'Mid-1980s',
-    d:  'Giovanni Paolucci',
+    d:  'Antonio Margheriti<br>(Credited as Anthony M. Dawson)',
     co: 'Italy',
     g:  'Action / Adventure',
     f:  'VHS',
